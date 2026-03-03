@@ -9,7 +9,7 @@
 [![Based on SafeLine](https://img.shields.io/badge/Based%20on-SafeLine%20CE-orange?style=flat-square)](https://github.com/chaitin/SafeLine)
 [![Docker](https://img.shields.io/badge/Docker-Required-2496ED?style=flat-square&logo=docker)](https://docker.com)
 [![Shell Script](https://img.shields.io/badge/Shell-Bash-4EAA25?style=flat-square&logo=gnubash)](setup.sh)
-[![Stars](https://img.shields.io/github/stars/YOUR_USERNAME/shieldwaf?style=flat-square)](https://github.com/YOUR_USERNAME/shieldwaf)
+[![Stars](https://img.shields.io/github/stars/mrcyb4r/shieldwaf?style=flat-square)](https://github.com/mrcyb4r/shieldwaf)
 
 **[Quick Start](#-quick-start) • [Add a Website](#-add-a-website-to-protect) • [How It Works](#-how-it-works) • [Project Structure](#-project-structure)**
 
@@ -69,7 +69,7 @@ Dashboard at :9443
 
 ```bash
 # Clone this repo
-git clone https://github.com/YOUR_USERNAME/shieldwaf.git
+git clone https://github.com/mrcyb4r/shieldwaf.git
 cd shieldwaf
 
 # Run the setup script
@@ -278,6 +278,6 @@ The original SafeLine WAF is developed by [Chaitin Tech](https://www.chaitin.cn)
 
 <div align="center">
 
-Made by **YOUR_NAME** · [GitHub](https://github.com/YOUR_USERNAME) · ⭐ Star if useful!
+Made by **mrcyb4r** · [GitHub](https://github.com/mrcyb4r) · ⭐ Star if useful!
 
 </div>
